@@ -65,7 +65,7 @@
     "conventional-commits-filter": "^6.0.1",
     "eslint": "^10.14.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.6.3",
     "prettier": "^3.9.10",
     "semantic-release": "^25.0.9",
     "supertest": "^7.0.0",
